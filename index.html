@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Naufaliya</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header container" id="home">
+    <a class="brand" href="#home">NAUFALIYA</a>
+    <nav aria-label="Main"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <a class="github" href="https://github.com/username"><i class="devicon-github-original" aria-hidden="true"></i> GitHub</a>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1><span>Hey, I'm Naufaliya.</span> <span>I explore embedded systems.</span></h1>
+        <p>Electronics &amp; Instrumentation undergraduate at UGM passionate about Instrumentation, IoT Systems, Embedded Engineering, and AI. I focus on building smart sensor systems and bridging physical hardware with intelligent software solutions.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+      <!-- Replace with: <img class="avatar" src="profile.jpg" alt="Naufaliya"> -->
+      <div class="avatar" role="img" aria-label="Profile photo placeholder">N</div>
+    </section>
+
+    <section>
+      <h2>Tech stack</h2>
+      <ul class="stack"><li><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML</li><li><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS</li><li><i class="devicon-cplusplus-plain colored" aria-hidden="true"></i>C++</li><li><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</li></ul>
+    </section>
+
+    <section id="projects">
+      <h2>Featured projects</h2>
+    <div class="grid">
+      <!-- Project 1: edit title, description, tags and pop-up -->
+      <article class="card" id="card1">
+        <div class="thumb">Project image</div>
+        <div class="card-body">
+          <h3>Project title 1</h3>
+          <p>Short description placeholder.</p>
+          <ul class="tags"><li>Technology</li><li>Technology</li></ul>
+          <a class="more" href="#project1">View Project ↗</a>
+        </div>
+      </article>
+      <!-- Project 2: edit title, description, tags and pop-up -->
+      <article class="card" id="card2">
+        <div class="thumb">Project image</div>
+        <div class="card-body">
+          <h3>Project title 2</h3>
+          <p>Short description placeholder.</p>
+          <ul class="tags"><li>Technology</li><li>Technology</li></ul>
+          <a class="more" href="#project2">View Project ↗</a>
+        </div>
+      </article>
+      <!-- Project 3: edit title, description, tags and pop-up -->
+      <article class="card" id="card3">
+        <div class="thumb">Project image</div>
+        <div class="card-body">
+          <h3>Project title 3</h3>
+          <p>Short description placeholder.</p>
+          <ul class="tags"><li>Technology</li><li>Technology</li></ul>
+          <a class="more" href="#project3">View Project ↗</a>
+        </div>
+      </article>
+    </div>
+    <div class="modal" id="project1" role="dialog" aria-labelledby="title1">
+      <div class="modal-box">
+        <a class="close" href="#card1" aria-label="Close">×</a>
+        <h2 id="title1">Project title 1</h2>
+        <div class="thumb">Project image</div>
+        <p>Project details placeholder: the goal, your role, the hardware and software used, and the result.</p>
+        <a class="btn" href="https://github.com/username">View on GitHub</a>
+      </div>
+    </div>
+    <div class="modal" id="project2" role="dialog" aria-labelledby="title2">
+      <div class="modal-box">
+        <a class="close" href="#card2" aria-label="Close">×</a>
+        <h2 id="title2">Project title 2</h2>
+        <div class="thumb">Project image</div>
+        <p>Project details placeholder: the goal, your role, the hardware and software used, and the result.</p>
+        <a class="btn" href="https://github.com/username">View on GitHub</a>
+      </div>
+    </div>
+    <div class="modal" id="project3" role="dialog" aria-labelledby="title3">
+      <div class="modal-box">
+        <a class="close" href="#card3" aria-label="Close">×</a>
+        <h2 id="title3">Project title 3</h2>
+        <div class="thumb">Project image</div>
+        <p>Project details placeholder: the goal, your role, the hardware and software used, and the result.</p>
+        <a class="btn" href="https://github.com/username">View on GitHub</a>
+      </div>
+    </div>
+    </section>
+
+    <div class="columns">
+      <section>
+        <h2>About</h2>
+        <p>Naufaliya is an Electronics and Instrumentation undergraduate student at Universitas Gadjah Mada (UGM), interested in developing technology that connects physical systems with intelligent software solutions.</p>
+        <p>Interests: Embedded Systems, Instrumentation, Sensors, IoT, and AI.</p>
+      </section>
+      <section>
+        <h2>Education and experience</h2>
+        <ol class="timeline">
+          <li><h3>Electronics and Instrumentation</h3><p>Universitas Gadjah Mada (UGM)</p></li>
+          <!-- Add new experience as another <li> -->
+        </ol>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+      <h2 class="big">Let's build something useful.</h2>
+      <p>Have a project or idea? I’d be glad to collaborate.</p>
+      <a class="btn primary" href="mailto:you@example.com">Email me</a>
+      <a class="github" href="https://github.com/username"><i class="devicon-github-original" aria-hidden="true"></i> GitHub</a>
+      </section>
+    </div>
+  </main>
+  <footer class="footer container">Naufaliya · Electronics &amp; Instrumentation, UGM</footer>
+</body>
+</html>
