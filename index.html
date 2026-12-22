@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Home | Naufaliya</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -12,13 +12,17 @@
   <header class="header container" id="home">
     <a class="brand" href="#home">NAUFALIYA</a>
     <nav aria-label="Main"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-    <a class="github" href="https://github.com/username"><i class="devicon-github-original" aria-hidden="true"></i> GitHub</a>
   </header>
   <main class="container">
     <section class="hero">
       <div>
-        <h1><span>Hey, I'm Naufaliya.</span> <span>I explore embedded systems.</span></h1>
-        <p>Electronics &amp; Instrumentation undergraduate at UGM passionate about Instrumentation, IoT Systems, Embedded Engineering, and AI. I focus on building smart sensor systems and bridging physical hardware with intelligent software solutions.</p>
+        <h1><span>Hi, I'm Naufaliya.</span></h1>
+        <h2 class="typing-text">Interested in <span class="auto-type" aria-hidden="true"></span><span class="sr-only">IoT systems, embedded engineering, artificial intelligence, and instrumentation.</span></h2>
+        <p>I focus on building smart sensor systems and bridging physical hardware with intelligent software solutions.</p>
+        <div class="tech-stack">
+          <h2>Tech stack</h2>
+          <ul class="stack"><li><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML</li><li><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS</li><li><i class="devicon-cplusplus-plain colored" aria-hidden="true"></i>C++</li><li><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</li><li><i class="devicon-arduino-plain colored" aria-hidden="true"></i>Arduino</li><li><svg class="esp32-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="6.5" width="11" height="11" rx="2"></rect><path d="M9 2.5v4m6-4v4m-6 11v4m6-4v4m-11-8h4m-4 6h4m11-6h4m-4 6h4"></path><path d="M10 10h4v4h-4z"></path></svg>ESP32</li></ul>
+        </div>
         <div class="actions">
           <a class="btn primary" href="#projects">View Projects</a>
           <a class="btn" href="#contact">Get in Touch</a>
@@ -28,70 +32,297 @@
       <div class="avatar" role="img" aria-label="Profile photo placeholder">N</div>
     </section>
 
-    <section>
-      <h2>Tech stack</h2>
-      <ul class="stack"><li><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML</li><li><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS</li><li><i class="devicon-cplusplus-plain colored" aria-hidden="true"></i>C++</li><li><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</li></ul>
-    </section>
-
     <section id="projects">
       <h2>Featured projects</h2>
     <div class="grid">
       <!-- Project 1: edit title, description, tags and pop-up -->
-      <article class="card" id="card1">
-        <div class="thumb">Project image</div>
+      <a class="card" id="card1" href="#project1">
+        <img 
+            class="thumb" 
+            src="images/project1.jpeg" 
+            alt="Screenshot of Naufaliya's portfolio website"
+        >
         <div class="card-body">
-          <h3>Project title 1</h3>
-          <p>Short description placeholder.</p>
-          <ul class="tags"><li>Technology</li><li>Technology</li></ul>
-          <a class="more" href="#project1">View Project ↗</a>
+          <h3>Portfolio Website</h3>
+          <p>My very first project: a personal website introducing my background and interests while showcasing selected work.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
         </div>
-      </article>
+      </a>
       <!-- Project 2: edit title, description, tags and pop-up -->
-      <article class="card" id="card2">
-        <div class="thumb">Project image</div>
+      <a class="card" id="card2" href="#project2">
+        <img 
+            class="thumb" 
+            src="images/project2.jpeg" 
+            alt="Dough's Pantry bakery landing page"
+        >
         <div class="card-body">
-          <h3>Project title 2</h3>
-          <p>Short description placeholder.</p>
-          <ul class="tags"><li>Technology</li><li>Technology</li></ul>
-          <a class="more" href="#project2">View Project ↗</a>
+          <h3>Dough's Pantry</h3>
+          <p>A polished cookie storefront showcasing flavors and prices, with direct WhatsApp ordering.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
         </div>
-      </article>
+      </a>
       <!-- Project 3: edit title, description, tags and pop-up -->
-      <article class="card" id="card3">
-        <div class="thumb">Project image</div>
+      <a class="card" id="card3" href="#project3">
+        <img 
+            class="thumb" 
+            src="images/project3.jpeg" 
+            alt="CVAT manual image-annotation workspace"
+        >
         <div class="card-body">
-          <h3>Project title 3</h3>
-          <p>Short description placeholder.</p>
-          <ul class="tags"><li>Technology</li><li>Technology</li></ul>
-          <a class="more" href="#project3">View Project ↗</a>
+          <h3>GYS Smart Surveillance System</h3>
+          <p>Contributed to a CCTV-based surveillance project by annotating visual data in CVAT for computer-vision model training.</p>
+          <ul class="tags"><li>CVAT</li><li>Data Annotation</li><li>Computer Vision</li><li>YOLO</li></ul>
         </div>
-      </article>
+      </a>
+      <!-- Project 4: edit title, description, tags and pop-up -->
+      <a class="card" id="card4" href="#project4">
+        <img 
+            class="thumb" 
+            src="images/project4.jpeg" 
+            alt="ARGUS prototype hardware and code"
+        >
+        <div class="card-body">
+          <h3>ARGUS — Air &amp; Radiant-temperature Guard Using Sensors</h3>
+          <p>An ESP32-S3-based IoT prototype for monitoring environmental conditions and object temperature through a local web dashboard.</p>
+          <ul class="tags"><li>ESP32-S3</li><li>IoT</li><li>Sensors</li><li>Web Dashboard</li></ul>
+        </div>
+      </a>
+      <!-- Project 5: edit title, description, tags and pop-up -->
+      <a class="card" id="card5" href="#project5">
+        <img 
+            class="thumb" 
+            src="images/project5.jpeg" 
+            alt="Smart waste management mobile app prototype"
+        >
+        <div class="card-body">
+          <h3>Smart Waste Management App (BMC)</h3>
+          <p>A smart waste management app concept connecting households, collectors, waste banks, and recyclers through scheduled pickups, QR-based verification, and rewards.</p>
+          <ul class="tags"><li>Business Model Canvas</li><li>UI/UX Prototype</li><li>Mobile App Concept</li></ul>
+        </div>
+      </a>
+      <a class="card" id="card6" href="#project6">
+        <div class="thumb pennyplan-placeholder" role="img" aria-label="PennyPlan money tracker preview">PennyPlan</div>
+        <div class="card-body">
+          <h3>PennyPlan — Student Expense Tracker</h3>
+          <p>A C++ program that helps students review spending from a CSV transaction dataset, find and sort transactions, and compare expenses against a monthly budget.</p>
+          <ul class="tags"><li>C++</li><li>CSV</li><li>Personal Finance</li></ul>
+        </div>
+      </a>
     </div>
     <div class="modal" id="project1" role="dialog" aria-labelledby="title1">
       <div class="modal-box">
         <a class="close" href="#card1" aria-label="Close">×</a>
-        <h2 id="title1">Project title 1</h2>
-        <div class="thumb">Project image</div>
-        <p>Project details placeholder: the goal, your role, the hardware and software used, and the result.</p>
-        <a class="btn" href="https://github.com/username">View on GitHub</a>
+        <div class="project-gallery" data-carousel aria-label="Portfolio Website images">
+          <img class="gallery-slide is-active" src="images/project1.jpeg" alt="Portfolio website screenshot" aria-hidden="false">
+          <div class="gallery-slide gallery-placeholder" role="img" aria-label="Additional photo placeholder for Portfolio Website" aria-hidden="true">Add another project image</div>
+          <button class="gallery-control gallery-prev" type="button" aria-label="Previous image">‹</button>
+          <button class="gallery-control gallery-next" type="button" aria-label="Next image">›</button>
+          <div class="gallery-pagination" role="group" aria-label="Portfolio Website images">
+            <button class="gallery-dot" type="button" aria-label="Show image 1" aria-pressed="true"></button>
+            <button class="gallery-dot" type="button" aria-label="Show image 2" aria-pressed="false"></button>
+          </div>
+          <span class="sr-only" aria-live="polite" aria-atomic="true" data-slide-status>Image 1 of 2</span>
+        </div>
+        <div class="modal-content">
+          <p class="project-category">Personal Portfolio</p>
+          <h2 id="title1">Portfolio Website</h2>
+          <p>My very first project: a personal website introducing my background, interests, and selected work.</p>
+          <div class="project-detail-grid">
+            <div>
+              <h3>Key Highlights</h3>
+              <ul class="highlights">
+                <li>Animated introduction and social links.</li>
+                <li>Project showcase and About section with education, skills, and interests.</li>
+                <li>Embedded Spotify players with favorite songs.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tech Stack</h3>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </div>
+          <a class="btn" href="https://naufaliya.github.io/web/" target="_blank" rel="noopener noreferrer">View Live Website</a>
+        </div>
       </div>
     </div>
     <div class="modal" id="project2" role="dialog" aria-labelledby="title2">
       <div class="modal-box">
         <a class="close" href="#card2" aria-label="Close">×</a>
-        <h2 id="title2">Project title 2</h2>
-        <div class="thumb">Project image</div>
-        <p>Project details placeholder: the goal, your role, the hardware and software used, and the result.</p>
-        <a class="btn" href="https://github.com/username">View on GitHub</a>
+        <div class="project-gallery" data-carousel aria-label="Dough's Pantry images">
+          <img class="gallery-slide is-active" src="images/project2.jpeg" alt="Dough's Pantry bakery landing page" aria-hidden="false">
+          <div class="gallery-slide gallery-placeholder" role="img" aria-label="Additional photo placeholder for Dough's Pantry" aria-hidden="true">Add another project image</div>
+          <button class="gallery-control gallery-prev" type="button" aria-label="Previous image">‹</button>
+          <button class="gallery-control gallery-next" type="button" aria-label="Next image">›</button>
+          <div class="gallery-pagination" role="group" aria-label="Dough's Pantry images">
+            <button class="gallery-dot" type="button" aria-label="Show image 1" aria-pressed="true"></button>
+            <button class="gallery-dot" type="button" aria-label="Show image 2" aria-pressed="false"></button>
+          </div>
+          <span class="sr-only" aria-live="polite" aria-atomic="true" data-slide-status>Image 1 of 2</span>
+        </div>
+        <div class="modal-content">
+          <p class="project-category">Cookie Storefront</p>
+          <h2 id="title2">Dough's Pantry</h2>
+          <p>A landing page for Dough's Pantry that presents its cookie lineup, brand story, and customer reviews, making it easy for visitors to explore flavors and place orders through WhatsApp.</p>
+          <div class="project-detail-grid">
+            <div>
+              <h3>Key Highlights</h3>
+              <ul class="highlights">
+                <li>Product catalog with cookie descriptions and prices.</li>
+                <li>Direct WhatsApp ordering from each product.</li>
+                <li>Brand story, customer reviews, and social links.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tech Stack</h3>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </div>
+          <a class="btn" href="https://naufaliya.github.io/Doughs/" target="_blank" rel="noopener noreferrer">View Live Website</a>
+        </div>
       </div>
     </div>
     <div class="modal" id="project3" role="dialog" aria-labelledby="title3">
       <div class="modal-box">
         <a class="close" href="#card3" aria-label="Close">×</a>
-        <h2 id="title3">Project title 3</h2>
-        <div class="thumb">Project image</div>
-        <p>Project details placeholder: the goal, your role, the hardware and software used, and the result.</p>
-        <a class="btn" href="https://github.com/username">View on GitHub</a>
+        <div class="project-gallery" data-carousel aria-label="GYS Smart Surveillance System images">
+          <img class="gallery-slide is-active" src="images/project3.jpeg" alt="CVAT manual image-annotation workspace" aria-hidden="false">
+          <div class="gallery-slide gallery-placeholder" role="img" aria-label="Additional photo placeholder for GYS Smart Surveillance System" aria-hidden="true">Add another project image</div>
+          <button class="gallery-control gallery-prev" type="button" aria-label="Previous image">‹</button>
+          <button class="gallery-control gallery-next" type="button" aria-label="Next image">›</button>
+          <div class="gallery-pagination" role="group" aria-label="GYS Smart Surveillance System images">
+            <button class="gallery-dot" type="button" aria-label="Show image 1" aria-pressed="true"></button>
+            <button class="gallery-dot" type="button" aria-label="Show image 2" aria-pressed="false"></button>
+          </div>
+          <span class="sr-only" aria-live="polite" aria-atomic="true" data-slide-status>Image 1 of 2</span>
+        </div>
+        <div class="modal-content">
+          <p class="project-category">Surveillance Data Annotation</p>
+          <h2 id="title3">GYS Smart Surveillance System</h2>
+          <p>Contributed to the GYS Smart Surveillance System by annotating surveillance imagery in CVAT. The labeled data supported the computer-vision workflow for real-time object detection and tracking.</p>
+          <div class="project-detail-grid">
+            <div>
+              <h3>Key Highlights</h3>
+              <ul class="highlights">
+                <li>Annotated surveillance imagery using CVAT.</li>
+                <li>Prepared labeled data to support object-detection model training.</li>
+                <li>Contributed to a CCTV-based system designed for real-time detection and tracking.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tech Stack</h3>
+              <ul class="tags"><li>CVAT</li><li>Data Annotation</li><li>Computer Vision</li><li>YOLO</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal" id="project4" role="dialog" aria-labelledby="title4">
+      <div class="modal-box">
+        <a class="close" href="#card4" aria-label="Close">×</a>
+        <div class="project-gallery" data-carousel aria-label="ARGUS project images">
+          <img class="gallery-slide is-active" src="images/argusphoto1.jpeg" alt="ARGUS hardware prototype and sensors" aria-hidden="false">
+          <img class="gallery-slide" src="images/argusphoto2.jpeg" alt="ARGUS microcontroller code" aria-hidden="true">
+          <img class="gallery-slide" src="images/argusphoto3.jpeg" alt="ARGUS monitoring dashboard" aria-hidden="true">
+          <button class="gallery-control gallery-prev" type="button" aria-label="Previous image">‹</button>
+          <button class="gallery-control gallery-next" type="button" aria-label="Next image">›</button>
+          <div class="gallery-pagination" role="group" aria-label="ARGUS project images">
+            <button class="gallery-dot" type="button" aria-label="Show image 1" aria-pressed="true"></button>
+            <button class="gallery-dot" type="button" aria-label="Show image 2" aria-pressed="false"></button>
+            <button class="gallery-dot" type="button" aria-label="Show image 3" aria-pressed="false"></button>
+          </div>
+          <span class="sr-only" aria-live="polite" aria-atomic="true" data-slide-status>Image 1 of 3</span>
+        </div>
+        <div class="modal-content">
+          <p class="project-category">IoT Monitoring Prototype</p>
+          <h2 id="title4">ARGUS — Air &amp; Radiant-temperature Guard Using Sensors</h2>
+          <p>ARGUS is an IoT prototype designed to monitor environmental conditions and object temperature. It uses sensors and a local web dashboard to display readings, with an alarm included in the design.</p>
+          <div class="project-detail-grid">
+            <div>
+              <h3>Key Highlights</h3>
+              <ul class="highlights">
+                <li>Designed to monitor temperature and humidity, gas/smoke, and object temperature.</li>
+                <li>Uses an ESP32-S3 as the central processing unit.</li>
+                <li>Includes a local web dashboard for displaying sensor data.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tech Stack</h3>
+              <ul class="tags"><li>ESP32-S3</li><li>IoT</li><li>C++</li><li>Sensors</li><li>Web Dashboard</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal" id="project5" role="dialog" aria-labelledby="title5">
+      <div class="modal-box">
+        <a class="close" href="#card5" aria-label="Close">×</a>
+        <div class="project-gallery" data-carousel aria-label="Smart Waste Management App images">
+          <img class="gallery-slide is-active" src="images/bmcdetail.jpeg" alt="Smart Waste Management Business Model Canvas and app concept" aria-hidden="false">
+          <img class="gallery-slide" src="images/project5.jpeg" alt="Smart Waste Management mobile app prototype screens" aria-hidden="true">
+          <button class="gallery-control gallery-prev" type="button" aria-label="Previous image">‹</button>
+          <button class="gallery-control gallery-next" type="button" aria-label="Next image">›</button>
+          <div class="gallery-pagination" role="group" aria-label="Smart Waste Management App images">
+            <button class="gallery-dot" type="button" aria-label="Show image 1" aria-pressed="true"></button>
+            <button class="gallery-dot" type="button" aria-label="Show image 2" aria-pressed="false"></button>
+          </div>
+          <span class="sr-only" aria-live="polite" aria-atomic="true" data-slide-status>Image 1 of 2</span>
+        </div>
+        <div class="modal-content">
+          <p class="project-category">Smart Waste Management · UI/UX Prototype</p>
+          <h2 id="title5">Smart Waste Management App (BMC)</h2>
+          <p>Developed with Team Absolute Cinema at Universitas Gadjah Mada, this mobile app concept and Business Model Canvas earned semifinalist recognition at Veteran Business Day. It proposes a more convenient and transparent approach to urban waste management.</p>
+          <div class="project-detail-grid">
+            <div>
+              <h3>Key Highlights</h3>
+              <ul class="highlights">
+                <li>Designed user flows for waste categorization, pickup scheduling, and location selection.</li>
+                <li>Prototyped QR-based verification for waste collection.</li>
+                <li>Included reward tracking and environmental impact metrics in the user journey.</li>
+                <li>Developed a business model connecting households, collectors, waste banks, and recycling partners.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Project Focus</h3>
+              <ul class="tags"><li>UI/UX Prototype</li><li>Business Model Canvas</li><li>Waste Management</li><li>QR Verification</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal" id="project6" role="dialog" aria-labelledby="title6">
+      <div class="modal-box">
+        <a class="close" href="#card6" aria-label="Close">×</a>
+        <div class="project-gallery" data-carousel aria-label="PennyPlan images">
+          <div class="gallery-slide gallery-placeholder pennyplan-placeholder is-active" role="img" aria-label="PennyPlan money tracker preview" aria-hidden="false">PennyPlan preview</div>
+          <div class="gallery-slide gallery-placeholder" role="img" aria-label="Additional photo placeholder for PennyPlan" aria-hidden="true">Add another project image</div>
+          <button class="gallery-control gallery-prev" type="button" aria-label="Previous image">‹</button>
+          <button class="gallery-control gallery-next" type="button" aria-label="Next image">›</button>
+          <div class="gallery-pagination" role="group" aria-label="PennyPlan images">
+            <button class="gallery-dot" type="button" aria-label="Show image 1" aria-pressed="true"></button>
+            <button class="gallery-dot" type="button" aria-label="Show image 2" aria-pressed="false"></button>
+          </div>
+          <span class="sr-only" aria-live="polite" aria-atomic="true" data-slide-status>Image 1 of 2</span>
+        </div>
+        <div class="modal-content">
+          <p class="project-category">Student Expense Tracker</p>
+          <h2 id="title6">PennyPlan — Student Expense Tracker</h2>
+          <p>PennyPlan is a menu-driven C++ expense tracker developed as a team project. It reads transaction records from a CSV file and helps students explore their spending and understand their budget status.</p>
+          <div class="project-detail-grid">
+            <div>
+              <h3>Key Highlights</h3>
+              <ul class="highlights">
+                <li>Loads and displays up to 1,000 transactions from a CSV file.</li>
+                <li>Finds transactions by name or category.</li>
+                <li>Sorts expenses from lowest to highest or highest to lowest.</li>
+                <li>Calculates total spending and remaining budget—or the amount over budget.</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tech Stack</h3>
+              <ul class="tags"><li>C++</li><li>CSV</li></ul>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
     </section>
@@ -114,10 +345,69 @@
       <h2 class="big">Let's build something useful.</h2>
       <p>Have a project or idea? I’d be glad to collaborate.</p>
       <a class="btn primary" href="mailto:you@example.com">Email me</a>
-      <a class="github" href="https://github.com/username"><i class="devicon-github-original" aria-hidden="true"></i> GitHub</a>
+      <a class="github" href="https://github.com/Naufaliya"><i class="devicon-github-original" aria-hidden="true"></i> GitHub</a>
       </section>
     </div>
   </main>
   <footer class="footer container">Naufaliya · Electronics &amp; Instrumentation, UGM</footer>
+  <script>
+    const autoType = document.querySelector(".auto-type");
+    const phrases = ["IoT Systems", "Embedded Engineering", "Artificial Intelligence", "Instrumentation"];
+
+    if (autoType) {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        autoType.textContent = phrases[0];
+      } else {
+        let phraseIndex = 0;
+        let characterIndex = 0;
+        let deleting = false;
+
+        const typeNextCharacter = () => {
+          const phrase = phrases[phraseIndex];
+          characterIndex += deleting ? -1 : 1;
+          autoType.textContent = phrase.slice(0, characterIndex);
+
+          let delay = deleting ? 38 : 72;
+          if (!deleting && characterIndex === phrase.length) {
+            deleting = true;
+            delay = 1400;
+          } else if (deleting && characterIndex === 0) {
+            deleting = false;
+            phraseIndex = (phraseIndex + 1) % phrases.length;
+            delay = 300;
+          }
+
+          window.setTimeout(typeNextCharacter, delay);
+        };
+
+        typeNextCharacter();
+      }
+    }
+
+    document.querySelectorAll("[data-carousel]").forEach((carousel) => {
+      const slides = Array.from(carousel.querySelectorAll(".gallery-slide"));
+      const dots = Array.from(carousel.querySelectorAll(".gallery-dot"));
+      const status = carousel.querySelector("[data-slide-status]");
+      let activeIndex = 0;
+
+      const showSlide = (index) => {
+        activeIndex = (index + slides.length) % slides.length;
+        slides.forEach((slide, slideIndex) => {
+          const isActive = slideIndex === activeIndex;
+          slide.classList.toggle("is-active", isActive);
+          slide.setAttribute("aria-hidden", String(!isActive));
+        });
+        dots.forEach((dot, dotIndex) => {
+          dot.setAttribute("aria-pressed", String(dotIndex === activeIndex));
+        });
+        status.textContent = `Image ${activeIndex + 1} of ${slides.length}`;
+      };
+
+      carousel.querySelector(".gallery-prev").addEventListener("click", () => showSlide(activeIndex - 1));
+      carousel.querySelector(".gallery-next").addEventListener("click", () => showSlide(activeIndex + 1));
+      dots.forEach((dot, index) => dot.addEventListener("click", () => showSlide(index)));
+    });
+
+  </script>
 </body>
 </html>
