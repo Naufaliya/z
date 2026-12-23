@@ -68,7 +68,10 @@ p { color:var(--muted); margin-bottom:12px; }
 .hero .actions .btn:active { transform:translateY(-1px) scale(.96); }
 .stack, .tags { display:flex; flex-wrap:wrap; gap:10px; list-style:none; }
 .stack { gap:7px; }
-.stack li { display:flex; align-items:center; gap:7px; padding:.45em .75em; background:var(--soft); border-radius:6px; font-size:.85rem; }
+.stack li { display:flex; align-items:center; gap:7px; padding:.45em .85em; border:1px solid rgb(53 75 96 / 22%); border-radius:999px; background:rgb(115 148 172 / 12%); font-size:.85rem; }
+@media (prefers-color-scheme:dark) {
+  .stack li { border-color:rgb(184 208 222 / 28%); background:rgb(115 148 172 / 18%); }
+}
 .stack i { font-size:1.2em; }
 .stack svg { width:1.2em; height:1.2em; flex:none; }
 .stack li, .tags li { font-family:"IBM Plex Mono", monospace; }
