@@ -88,8 +88,8 @@ p { color:var(--muted); margin-bottom:12px; }
 .grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:clamp(18px, 2vw, 32px); }
 .card { display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; box-shadow:0 4px 14px rgb(0 0 0 / 4%); transition:transform 200ms ease, box-shadow 200ms ease; cursor:pointer; }
 .card:hover, .card:focus-within { z-index:1; transform:translateY(-6px) scale(1.015); box-shadow:0 12px 28px rgb(0 0 0 / 12%); text-decoration:none; }
-.thumb { aspect-ratio:4/3; display:grid; place-items:center; background:var(--soft); color:var(--muted); }
-.card .thumb { width:100%; aspect-ratio:2/1; object-fit:cover; }
+.thumb { aspect-ratio:16/9; display:grid; place-items:center; background:var(--soft); color:var(--muted); }
+.card .thumb { width:100%; aspect-ratio:16/9; object-fit:cover; }
 .pennyplan-placeholder { background:linear-gradient(135deg, var(--soft), var(--card)); color:var(--muted); font-weight:600; letter-spacing:.04em; }
 .card-body { display:flex; flex-direction:column; flex:1; gap:14px; padding:clamp(18px, 1.8vw, 30px); }
 .card-body p { margin:0; }
@@ -99,7 +99,7 @@ p { color:var(--muted); margin-bottom:12px; }
 .modal:target { display:flex; }
 html:has(.modal:target), body:has(.modal:target) { overflow:hidden; }
 .modal-box { position:relative; width:min(900px, 100%); max-height:calc(100vh - 48px); margin:auto; overflow-y:auto; overscroll-behavior:contain; background:var(--card); border-radius:14px; box-shadow:0 24px 70px rgb(0 0 0 / 25%); }
-.project-gallery { position:relative; height:clamp(280px, 36vw, 440px); max-height:50vh; overflow:hidden; background:var(--soft); border-radius:14px 14px 0 0; }
+.project-gallery { position:relative; aspect-ratio:16/9; overflow:hidden; background:var(--soft); border-radius:14px 14px 0 0; }
 .gallery-slide { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; visibility:hidden; transform:translateX(12px); transition:opacity 240ms ease, transform 240ms ease, visibility 240ms; }
 .gallery-slide.is-active { opacity:1; visibility:visible; transform:translateX(0); }
 .gallery-placeholder { display:grid; place-items:center; background:linear-gradient(135deg, var(--soft), var(--card)); color:var(--muted); font-weight:600; letter-spacing:.04em; }
@@ -146,7 +146,6 @@ html:has(.modal:target), body:has(.modal:target) { overflow:hidden; }
   nav { justify-content:flex-end; }
   .modal { padding:12px; }
   .modal-box { max-height:calc(100vh - 24px); }
-  .project-gallery { height:clamp(220px, 60vw, 340px); max-height:45vh; }
   .modal-content { padding:20px; }
   .project-detail-grid { grid-template-columns:1fr; gap:0; }
   .hero { grid-template-columns:1fr; gap:24px; padding-top:32px; }
