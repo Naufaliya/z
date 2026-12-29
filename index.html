@@ -41,7 +41,7 @@
         <a class="card" id="card6" href="#project6">
           <img 
               class="thumb" 
-              src="images/DiCatat.png" 
+              src="images/DiCatat.jpg" 
               alt="DiCatat"
           >
           <div class="card-body">
@@ -53,7 +53,7 @@
         <a class="card" id="card5" href="#project5">
           <img 
               class="thumb" 
-              src="images/projectbmc.png" 
+              src="images/projectbmc.jpg" 
               alt="Smart waste management mobile app prototype"
           >
           <div class="card-body">
@@ -79,7 +79,7 @@
         <a class="card" id="card4" href="#project4">
           <img 
               class="thumb" 
-              src="images/project4.jpeg" 
+              src="images/project4.jpg" 
               alt="ARGUS prototype hardware and code"
           >
           <div class="card-body">
@@ -93,7 +93,7 @@
         <a class="card" id="card2" href="#project2">
           <img 
               class="thumb" 
-              src="images/rojectdoughs.png" 
+              src="images/rojectdoughs.jpg" 
               alt="Dough's Pantry cookie bundle packages"
           >
           <div class="card-body">
@@ -105,7 +105,7 @@
         <a class="card" id="card1" href="#project1">
           <img 
               class="thumb" 
-              src="images/project1.png" 
+              src="images/project1.jpg" 
               alt="Screenshot of Naufaliya's portfolio website"
           >
           <div class="card-body">
@@ -125,7 +125,7 @@
       <div class="modal-box">
         <a class="close" href="#card1" aria-label="Close">×</a>
         <div class="project-gallery" aria-label="Portfolio Website image">
-          <img class="gallery-slide is-active" src="images/project1.png" alt="Portfolio website screenshot" aria-hidden="false">
+          <img class="gallery-slide is-active" src="images/project1.jpg" alt="Portfolio website screenshot" aria-hidden="false">
         </div>
         <div class="modal-content">
           <p class="project-category">Personal Portfolio</p>
@@ -152,7 +152,7 @@
       <div class="modal-box">
         <a class="close" href="#card2" aria-label="Close">×</a>
         <div class="project-gallery" aria-label="Dough's Pantry image">
-          <img class="gallery-slide is-active" src="images/rojectdoughs.png" alt="Dough's Pantry cookie bundle packages" aria-hidden="false">
+          <img class="gallery-slide is-active" src="images/rojectdoughs.jpg" alt="Dough's Pantry cookie bundle packages" aria-hidden="false">
         </div>
         <div class="modal-content">
           <p class="project-category">Cookie Storefront</p>
@@ -207,8 +207,8 @@
       <div class="modal-box">
         <a class="close" href="#card4" aria-label="Close">×</a>
         <div class="project-gallery" data-carousel aria-label="ARGUS project images">
-          <img class="gallery-slide is-active" src="images/project4.jpeg" alt="ARGUS prototype hardware and code" aria-hidden="false">
-          <img class="gallery-slide" src="images/argusphoto3.jpeg" alt="ARGUS monitoring dashboard" aria-hidden="true">
+          <img class="gallery-slide is-active" src="images/project4.jpg" alt="ARGUS prototype hardware and code" aria-hidden="false">
+          <img class="gallery-slide" src="images/argusphoto3.jpg" alt="ARGUS monitoring dashboard" aria-hidden="true">
           <button class="gallery-control gallery-prev" type="button" aria-label="Previous image">‹</button>
           <button class="gallery-control gallery-next" type="button" aria-label="Next image">›</button>
           <div class="gallery-pagination" role="group" aria-label="ARGUS project images">
@@ -242,7 +242,7 @@
       <div class="modal-box">
         <a class="close" href="#card5" aria-label="Close">×</a>
         <div class="project-gallery" aria-label="Smart Waste Management App image">
-          <img class="gallery-slide is-active" src="images/projectbmc.png" alt="Smart waste management mobile app prototype" aria-hidden="false">
+          <img class="gallery-slide is-active" src="images/projectbmc.jpg" alt="Smart waste management mobile app prototype" aria-hidden="false">
         </div>
         <div class="modal-content">
           <p class="project-category">Smart Waste Management · UI/UX Prototype</p>
@@ -270,7 +270,7 @@
       <div class="modal-box">
         <a class="close" href="#card6" aria-label="Close">×</a>
         <div class="project-gallery" aria-label="PennyPlan image">
-          <img class="gallery-slide is-active" src="images/DiCatat.png" alt="DiCatat" aria-hidden="false">
+          <img class="gallery-slide is-active" src="images/DiCatat.jpg" alt="DiCatat" aria-hidden="false">
         </div>
         <div class="modal-content">
           <p class="project-category">Student Expense Tracker</p>
@@ -498,6 +498,27 @@
     mobileView.addEventListener("change", syncMobileSlides);
     reducedMotion.addEventListener("change", scheduleAutoAdvance);
     syncMobileSlides();
+
+    const navLinks = Array.from(document.querySelectorAll('nav a[href^="#"]'));
+    const navTargets = navLinks.map((link) => document.querySelector(link.getAttribute("href"))).filter(Boolean);
+    const updateNavCurrent = () => {
+      const focusLine = window.innerHeight * 0.3;
+      let current = navTargets[0];
+      for (const target of navTargets) {
+        if (target.getBoundingClientRect().top <= focusLine) current = target;
+      }
+      if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 8) {
+        current = navTargets[navTargets.length - 1];
+      }
+      navLinks.forEach((link) => {
+        if (link.getAttribute("href") === "#" + current.id) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      });
+    };
+
+    window.addEventListener("scroll", updateNavCurrent, { passive: true });
+    window.addEventListener("resize", updateNavCurrent);
+    updateNavCurrent();
 
   </script>
 </body>

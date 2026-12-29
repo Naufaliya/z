@@ -41,7 +41,7 @@ nav { justify-self:end; display:flex; gap:clamp(8px, 1vw, 14px); }
 nav a { display:inline-flex; align-items:center; justify-content:center; padding:8px 14px; border:1px solid transparent; border-radius:999px; background:var(--card); transition:transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease, color 180ms ease; }
 nav a:hover, nav a:active { transform:translateY(-3px) scale(1.04); background:var(--text); border-color:var(--text); color:var(--bg); box-shadow:0 6px 14px rgb(0 0 0 / 14%); text-decoration:none; }
 nav a:active { transform:translateY(-1px) scale(.96); }
-nav a[aria-current] { font-weight:600; }
+nav a[aria-current] { font-weight:600; background:var(--text); border-color:var(--text); color:var(--bg); }
 .github { display:inline-flex; align-items:center; gap:8px; font-weight:500; }
 
 /* Sections and type */
