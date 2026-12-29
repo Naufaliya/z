@@ -37,83 +37,89 @@
     <section id="projects">
       <h2>Projects</h2>
     <div class="grid">
-      <!-- Project 1: edit title, description, tags and pop-up -->
-      <a class="card" id="card1" href="#project1">
-        <img 
-            class="thumb" 
-            src="images/project1.png" 
-            alt="Screenshot of Naufaliya's portfolio website"
-        >
-        <div class="card-body">
-          <h3>Portfolio Website</h3>
-          <p>My very first project: a personal website introducing my background and interests while showcasing selected work.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
-        </div>
-      </a>
-      <!-- Project 2: edit title, description, tags and pop-up -->
-      <a class="card" id="card2" href="#project2">
-        <img 
-            class="thumb" 
-            src="images/rojectdoughs.png" 
-            alt="Dough's Pantry cookie bundle packages"
-        >
-        <div class="card-body">
-          <h3>Dough's Pantry</h3>
-          <p>A branded cookie storefront featuring product selections, bundle offers, and customer reviews.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Figma</li></ul>
-        </div>
-      </a>
-      <!-- Project 3: edit title, description, tags and pop-up -->
-      <a class="card" id="card3" href="#project3">
-        <img 
-            class="thumb" 
-            src="images/project3.jpeg" 
-            alt="CVAT manual image-annotation workspace"
-        >
-        <div class="card-body">
-          <h3>GYS Smart Surveillance System</h3>
-          <p>Contributed to a CCTV-based surveillance project by annotating visual data in CVAT for computer-vision model training.</p>
-          <ul class="tags"><li>CVAT</li><li>Data Annotation</li><li>Computer Vision</li><li>YOLO</li></ul>
-        </div>
-      </a>
-      <!-- Project 4: edit title, description, tags and pop-up -->
-      <a class="card" id="card4" href="#project4">
-        <img 
-            class="thumb" 
-            src="images/project4.jpeg" 
-            alt="ARGUS prototype hardware and code"
-        >
-        <div class="card-body">
-          <h3>ARGUS — Air &amp; Radiant-temperature Guard Using Sensors</h3>
-          <p>An ESP32-S3-based IoT prototype for monitoring environmental conditions and object temperature through a local web dashboard.</p>
-          <ul class="tags"><li>ESP32-S3</li><li>IoT</li><li>Sensors</li><li>Web Dashboard</li></ul>
-        </div>
-      </a>
-      <!-- Project 5: edit title, description, tags and pop-up -->
-      <a class="card" id="card5" href="#project5">
-        <img 
-            class="thumb" 
-            src="images/projectbmc.png" 
-            alt="Smart waste management mobile app prototype"
-        >
-        <div class="card-body">
-          <h3>Smart Waste Management App (BMC)</h3>
-          <p>A smart waste management app concept connecting households, collectors, waste banks, and recyclers through scheduled pickups, QR-based verification, and rewards.</p>
-          <ul class="tags"><li>Business Model Canvas</li><li>UI/UX Prototype</li><li>Mobile App Concept</li></ul>
-        </div>
-      </a>
-      <a class="card" id="card6" href="#project6">
-        <img 
-            class="thumb" 
-            src="images/DiCatat.png" 
-            alt="DiCatat"
-        >
-        <div class="card-body">
-          <h3>PennyPlan — Student Expense Tracker</h3>
-          <p>A C++ program that helps students review spending from a CSV transaction dataset, find and sort transactions, and compare expenses against a monthly budget.</p>
-          <ul class="tags"><li>C++</li><li>CSV</li><li>Personal Finance</li></ul>
-        </div>
-      </a>
+      <div class="project-slide is-active">
+        <a class="card" id="card6" href="#project6">
+          <img 
+              class="thumb" 
+              src="images/DiCatat.png" 
+              alt="DiCatat"
+          >
+          <div class="card-body">
+            <h3>PennyPlan — Student Expense Tracker</h3>
+            <p>A C++ program that helps students review spending from a CSV transaction dataset, find and sort transactions, and compare expenses against a monthly budget.</p>
+            <ul class="tags"><li>C++</li><li>CSV</li><li>Personal Finance</li></ul>
+          </div>
+        </a>
+        <a class="card" id="card5" href="#project5">
+          <img 
+              class="thumb" 
+              src="images/projectbmc.png" 
+              alt="Smart waste management mobile app prototype"
+          >
+          <div class="card-body">
+            <h3>Smart Waste Management App (BMC)</h3>
+            <p>A smart waste management app concept connecting households, collectors, waste banks, and recyclers through scheduled pickups, QR-based verification, and rewards.</p>
+            <ul class="tags"><li>Business Model Canvas</li><li>UI/UX Prototype</li><li>Mobile App Concept</li></ul>
+          </div>
+        </a>
+      </div>
+      <div class="project-slide">
+        <a class="card" id="card3" href="#project3">
+          <img 
+              class="thumb" 
+              src="images/project3.jpeg" 
+              alt="CVAT manual image-annotation workspace"
+          >
+          <div class="card-body">
+            <h3>GYS Smart Surveillance System</h3>
+            <p>Contributed to a CCTV-based surveillance project by annotating visual data in CVAT for computer-vision model training.</p>
+            <ul class="tags"><li>CVAT</li><li>Data Annotation</li><li>Computer Vision</li><li>YOLO</li></ul>
+          </div>
+        </a>
+        <a class="card" id="card4" href="#project4">
+          <img 
+              class="thumb" 
+              src="images/project4.jpeg" 
+              alt="ARGUS prototype hardware and code"
+          >
+          <div class="card-body">
+            <h3>ARGUS — Air &amp; Radiant-temperature Guard Using Sensors</h3>
+            <p>An ESP32-S3-based IoT prototype for monitoring environmental conditions and object temperature through a local web dashboard.</p>
+            <ul class="tags"><li>ESP32-S3</li><li>IoT</li><li>Sensors</li><li>Web Dashboard</li></ul>
+          </div>
+        </a>
+      </div>
+      <div class="project-slide">
+        <a class="card" id="card2" href="#project2">
+          <img 
+              class="thumb" 
+              src="images/rojectdoughs.png" 
+              alt="Dough's Pantry cookie bundle packages"
+          >
+          <div class="card-body">
+            <h3>Dough's Pantry</h3>
+            <p>A branded cookie storefront featuring product selections, bundle offers, and customer reviews.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Figma</li></ul>
+          </div>
+        </a>
+        <a class="card" id="card1" href="#project1">
+          <img 
+              class="thumb" 
+              src="images/project1.png" 
+              alt="Screenshot of Naufaliya's portfolio website"
+          >
+          <div class="card-body">
+            <h3>Portfolio Website</h3>
+            <p>My very first project: a personal website introducing my background and interests while showcasing selected work.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="project-pagination" role="group" aria-label="Project slides">
+      <button class="project-dot" type="button" aria-label="Show projects 1 and 2" aria-pressed="true"></button>
+      <button class="project-dot" type="button" aria-label="Show projects 3 and 4" aria-pressed="false"></button>
+      <button class="project-dot" type="button" aria-label="Show projects 5 and 6" aria-pressed="false"></button>
     </div>
     <div class="modal" id="project1" role="dialog" aria-labelledby="title1">
       <div class="modal-box">
@@ -370,6 +376,128 @@
       carousel.querySelector(".gallery-next").addEventListener("click", () => showSlide(activeIndex + 1));
       dots.forEach((dot, index) => dot.addEventListener("click", () => showSlide(index)));
     });
+
+    const projectSlides = Array.from(document.querySelectorAll(".project-slide"));
+    const projectDots = Array.from(document.querySelectorAll(".project-dot"));
+    const projectsSection = document.getElementById("projects");
+    const mobileView = window.matchMedia("(max-width:600px)");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion:reduce)");
+    const idleDelay = 2000;
+    let activeSlide = 0;
+    let autoTimer = null;
+    let idleTimer = null;
+    let leaveTimer = null;
+    let isIdle = true;
+    let isVisible = false;
+
+    const clearAutoAdvance = () => {
+      window.clearTimeout(autoTimer);
+      autoTimer = null;
+    };
+
+    const canAutoAdvance = () =>
+      mobileView.matches && !reducedMotion.matches && isIdle && isVisible && !document.querySelector(".modal:target");
+
+    const scheduleAutoAdvance = () => {
+      clearAutoAdvance();
+      if (!canAutoAdvance()) return;
+      autoTimer = window.setTimeout(() => {
+        showProjectSlide(activeSlide + 1);
+        scheduleAutoAdvance();
+      }, idleDelay);
+    };
+
+    const markActivity = () => {
+      isIdle = false;
+      window.clearTimeout(idleTimer);
+      clearAutoAdvance();
+      idleTimer = window.setTimeout(() => {
+        isIdle = true;
+        scheduleAutoAdvance();
+      }, idleDelay);
+    };
+
+    function showProjectSlide(index) {
+      const next = (index + projectSlides.length) % projectSlides.length;
+      if (next === activeSlide) return;
+      const outgoing = projectSlides[activeSlide];
+      const incoming = projectSlides[next];
+      projectSlides.forEach((slide) => {
+        if (slide !== outgoing) slide.classList.remove("is-leaving");
+      });
+      outgoing.classList.remove("is-active");
+      outgoing.classList.add("is-leaving");
+      incoming.classList.add("is-active");
+      window.clearTimeout(leaveTimer);
+      leaveTimer = window.setTimeout(() => outgoing.classList.remove("is-leaving"), 340);
+      activeSlide = next;
+      projectDots.forEach((dot, dotIndex) => {
+        dot.setAttribute("aria-pressed", String(dotIndex === next));
+      });
+    }
+
+    projectDots.forEach((dot, index) => {
+      dot.addEventListener("click", () => {
+        markActivity();
+        showProjectSlide(index);
+      });
+    });
+
+    let touchStartX = 0;
+    let touchStartY = 0;
+    const projectGrid = document.querySelector(".grid");
+    projectGrid.addEventListener("touchstart", (event) => {
+      touchStartX = event.changedTouches[0].clientX;
+      touchStartY = event.changedTouches[0].clientY;
+      markActivity();
+    }, { passive: true });
+    projectGrid.addEventListener("touchend", (event) => {
+      const dx = event.changedTouches[0].clientX - touchStartX;
+      const dy = event.changedTouches[0].clientY - touchStartY;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) {
+        markActivity();
+        showProjectSlide(activeSlide + (dx < 0 ? 1 : -1));
+      }
+    }, { passive: true });
+
+    ["scroll", "wheel", "touchmove", "hashchange"].forEach((type) => {
+      window.addEventListener(type, markActivity, { passive: true });
+    });
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(([entry]) => {
+        isVisible = entry.isIntersecting;
+        if (isVisible) scheduleAutoAdvance();
+        else clearAutoAdvance();
+      }, { threshold: 0.3 });
+      observer.observe(projectsSection);
+    } else {
+      isVisible = true;
+    }
+
+    const syncMobileSlides = () => {
+      clearAutoAdvance();
+      window.clearTimeout(idleTimer);
+      isIdle = true;
+      if (mobileView.matches) {
+        projectSlides.forEach((slide, index) => {
+          slide.classList.toggle("is-active", index === activeSlide);
+          slide.classList.remove("is-leaving");
+        });
+        projectDots.forEach((dot, index) => {
+          dot.setAttribute("aria-pressed", String(index === activeSlide));
+        });
+        scheduleAutoAdvance();
+      } else {
+        projectSlides.forEach((slide) => {
+          slide.classList.remove("is-active", "is-leaving");
+        });
+      }
+    };
+
+    mobileView.addEventListener("change", syncMobileSlides);
+    reducedMotion.addEventListener("change", scheduleAutoAdvance);
+    syncMobileSlides();
 
   </script>
 </body>
